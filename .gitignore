@@ -1,0 +1,99 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checker
+.mypy_cache/
+
+# Ruff / Lint cache
+.ruff_cache/
+
+# ==============================
+# Logs & Runtime Data
+# ==============================
+*.log
+*.csv
+output/
+logs/
+data/generated/
+firmware/
+legacy/
+outdated/
+max6675test/
+
+# ==============================
+# IDE / Editor
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# ==============================
+# OS files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Jupyter
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Arduino
+# ==============================
+*.hex
+*.elf
+*.ino.cpp
+*.ino.cpp.o
+
+# Arduino build folders
+build-*/
+arduino_build_*/
+
+# ==============================
+# Raspberry Pi / system specific
+# ==============================
+*.db-journal
+*.sqlite3
+*.sqlite3-journal
+
+# ==============================
+# Archives / temp files
+# ==============================
+*.rar
+*.zip
+*.tar
+*.gz
+archives/
+
+# ==============================
+# Local config (DO NOT COMMIT)
+# ==============================
+config/local.yaml
+config/*.local.yaml
+.env
